@@ -1,0 +1,23 @@
+# Hardware
+
+The homelab runs on a repurposed Acer TravelMate P2510-G2-MG laptop with a faulty LCD display. The machine operates headlessly, with server administration performed remotely.
+
+## Hardware Specifications
+
+| Component | Specification |
+|---|---|
+| Laptop Model | Acer TravelMate P2510-G2-MG |
+| Processor | Intel Core i7-8550U |
+| CPU Cores / Threads | 4 Cores / 8 Threads |
+| Memory | 8 GB RAM |
+| Primary Storage | 119.2 GB NVMe SSD |
+| Secondary Storage | 1 TB Western Digital HDD |
+
+## Storage Allocation
+
+The two drives serve different purposes:
+
+- **NVMe SSD:** Used for the operating system and development tools.
+- **HDD:** Used for Docker data, media files, and local AI models.
+
+This storage arrangement keeps the operating system and development tools on the SSD while providing additional capacity for application data and larger files.
