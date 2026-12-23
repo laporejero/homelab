@@ -21,3 +21,22 @@ The two drives serve different purposes:
 - **HDD:** Used for Docker data, media files, and local AI models.
 
 This storage arrangement keeps the operating system and development tools on the SSD while providing additional capacity for application data and larger files.
+
+## Networking Equipment
+
+Aside from the laptop, I also use the following equipment for my homelab network.
+
+| Equipment | Purpose |
+|---|---|
+| Home Router | Provides the connection to my home network and the internet. |
+| Ethernet Switch | Connects the Ubuntu Server and Windows PC to the home network. |
+| Ethernet Cables | Connect the router, switch, Ubuntu Server, and Windows PC. |
+| External Monitor | Used when I need to access the server locally. |
+
+### Network Connection
+
+My Ubuntu Server and Windows PC are connected to the home router through an Ethernet switch.
+
+The network connection is arranged as follows:
+
+`Router → Ethernet Switch → Ubuntu Server and Windows PC`
