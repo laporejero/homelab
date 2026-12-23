@@ -32,11 +32,3 @@ Aside from the laptop, I also use the following equipment for my homelab network
 | Ethernet Switch | Connects the Ubuntu Server and Windows PC to the home network. |
 | Ethernet Cables | Connect the router, switch, Ubuntu Server, and Windows PC. |
 | External Monitor | Used when I need to access the server locally. |
-
-### Network Connection
-
-My Ubuntu Server and Windows PC are connected to the home router through an Ethernet switch.
-
-The network connection is arranged as follows:
-
-`Router → Ethernet Switch → Ubuntu Server and Windows PC`

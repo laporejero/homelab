@@ -43,3 +43,23 @@ Here are some of the application ports I configured:
 | 8080 | Open WebUI | LAN and Docker network |
 
 These firewall rules help control which devices and networks can access my applications.
+
+### Network Connection
+
+My Ubuntu Server and Windows PC are connected to the home router through an Ethernet switch.
+
+The network connection is arranged as follows:
+
+`Router → Ethernet Switch → Ubuntu Server and Windows PC`
+
+## Network Topology
+
+The following diagram shows how my Ubuntu Server and Windows PC are connected to my home network.
+
+```mermaid
+flowchart TD
+    Internet((Internet)) --> Router[Home Router]
+    Router --> Switch[Ethernet Switch]
+    Switch --> Server[Ubuntu Server]
+    Switch --> PC[Windows PC]
+```
